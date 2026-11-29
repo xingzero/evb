@@ -3653,6 +3653,34 @@
             "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
         },
         {
+            "key": "csp_Mahua",
+            "name": "麻花2(SP)",
+            "type": 3,
+            "api": "csp_Mahua",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Kanju",
+            "name": "Kanju(SP)",
+            "type": 3,
+            "api": "csp_Kanju",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_FourK",
+            "name": "FourK(SP)",
+            "type": 3,
+            "api": "csp_FourK",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_YueTingBa",
+            "name": "悦听吧(SP)",
+            "type": 3,
+            "api": "csp_YueTingBa",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
             "key": "马猴",
             "name": "马猴(SP)",
             "type": 3,
