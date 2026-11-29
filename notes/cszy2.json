@@ -3548,6 +3548,111 @@
             "jar": "https://wxkb-res-1258476243.cos.ap-shanghai.myqcloud.com/web/img/8848100788856671/mPbH32yrcujod8XE5oJQSN_20260810094351#.png;md5;55277b00fefe6adfc3288a84f3197c24"
         },
         {
+            "key": "csp_AppTe",
+            "name": "天鹅2(SP)",
+            "type": 3,
+            "api": "csp_AppTe",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_LanYing",
+            "name": "蓝影(SP)",
+            "type": 3,
+            "api": "csp_LanYing",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_OmoFun",
+            "name": "OmoFun(SP)",
+            "type": 3,
+            "api": "csp_OmoFun",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_AppShdm",
+            "name": "AppShdm(SP)",
+            "type": 3,
+            "api": "csp_AppShdm",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_ShanJu",
+            "name": "ShanJu(SP)",
+            "type": 3,
+            "api": "csp_ShanJu",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Dalv",
+            "name": "Dalv(SP)",
+            "type": 3,
+            "api": "csp_Dalv",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_FqCenc",
+            "name": "FqCenc(SP)",
+            "type": 3,
+            "api": "csp_FqCenc",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_GiriGiri",
+            "name": "GiriGiri(SP)",
+            "type": 3,
+            "api": "csp_GiriGiri",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Shanjuvod",
+            "name": "Shanjuvod(SP)",
+            "type": 3,
+            "api": "csp_Shanjuvod",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Shipu",
+            "name": "Shipu(SP)",
+            "type": 3,
+            "api": "csp_Shipu",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Tegou",
+            "name": "Tegou(SP)",
+            "type": 3,
+            "api": "csp_Tegou",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_Tianji",
+            "name": "Tianji(SP)",
+            "type": 3,
+            "api": "csp_Tianji",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_TuijianSy",
+            "name": "TuijianSy(SP)",
+            "type": 3,
+            "api": "csp_TuijianSy",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
+            "key": "csp_XingYing",
+            "name": "XingYing(SP)",
+            "type": 3,
+            "api": "csp_XingYing",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+         {
+            "key": "csp_Zjm",
+            "name": "Zjm(SP)",
+            "type": 3,
+            "api": "csp_Zjm",
+            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+        },
+        {
             "key": "马猴",
             "name": "马猴(SP)",
             "type": 3,
