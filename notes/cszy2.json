@@ -3552,133 +3552,230 @@
             "name": "天鹅2(SP)",
             "type": 3,
             "api": "csp_AppTe",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_Gateway",
+            "name": "门卫(SP)",
+            "type": 3,
+            "api": "csp_Gateway",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "JuXiaFan",
+            "name": "下饭(SP)",
+            "type": 3,
+            "api": "csp_JuXiaFan",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": {
+                "site": "http://jumianfei.com",
+                "danmu": true,
+                "danmu_api": "https://dm.211.li/nonay"
+            },
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "tvb_yunbo",
+            "name": "云播(SP)",
+            "type": 3,
+            "api": "csp_HiApp",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "api_base": "http://app.tuxianimg.com/api/vod/",
+                "aes_key": "MickwrKuMickwrKu",
+                "aes_iv": "MickwrKuMickwrKu",
+                "platform": "android",
+                "referer": "http://app.tuxianimg.com/",
+                "danmu": true,
+                "danmu_api": "https://dm.211.li/nonay"
+            },
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_HongguoDM",
+            "name": "HongguoDM(SP)",
+            "type": 3,
+            "api": "csp_HongguoDM",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_HongGuoV5",
+            "name": "HongGuoV5(SP)",
+            "type": 3,
+            "api": "csp_HongGuoV5",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_HanJuTV",
+            "name": "HanJuTV(SP)",
+            "type": 3,
+            "api": "csp_HanJuTV",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_QuKan4K",
+            "name": "QuKan4K(SP)",
+            "type": 3,
+            "api": "csp_QuKan4K",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_YingTan4K",
+            "name": "YingTan4K(SP)",
+            "type": 3,
+            "api": "csp_YingTan4K",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_Qingmai",
+            "name": "Qingmai(SP)",
+            "type": 3,
+            "api": "csp_Qingmai",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_HC",
+            "name": "HC(SP)",
+            "type": 3,
+            "api": "csp_HC",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "csp_xlyss",
+            "name": "xlyss(SP)",
+            "type": 3,
+            "api": "csp_xlys",
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_LanYing",
             "name": "蓝影(SP)",
             "type": 3,
             "api": "csp_LanYing",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_OmoFun",
             "name": "OmoFun(SP)",
             "type": 3,
             "api": "csp_OmoFun",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_AppShdm",
             "name": "AppShdm(SP)",
             "type": 3,
             "api": "csp_AppShdm",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_ShanJu",
             "name": "ShanJu(SP)",
             "type": 3,
             "api": "csp_ShanJu",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Dalv",
             "name": "Dalv(SP)",
             "type": 3,
             "api": "csp_Dalv",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_FqCenc",
             "name": "FqCenc(SP)",
             "type": 3,
             "api": "csp_FqCenc",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_GiriGiri",
             "name": "GiriGiri(SP)",
             "type": 3,
             "api": "csp_GiriGiri",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Shanjuvod",
             "name": "Shanjuvod(SP)",
             "type": 3,
             "api": "csp_Shanjuvod",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Shipu",
             "name": "Shipu(SP)",
             "type": 3,
             "api": "csp_Shipu",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Tegou",
             "name": "Tegou(SP)",
             "type": 3,
             "api": "csp_Tegou",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Tianji",
             "name": "Tianji(SP)",
             "type": 3,
             "api": "csp_Tianji",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_TuijianSy",
             "name": "TuijianSy(SP)",
             "type": 3,
             "api": "csp_TuijianSy",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_XingYing",
             "name": "XingYing(SP)",
             "type": 3,
             "api": "csp_XingYing",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
          {
             "key": "csp_Zjm",
             "name": "Zjm(SP)",
             "type": 3,
             "api": "csp_Zjm",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Mahua",
             "name": "麻花2(SP)",
             "type": 3,
             "api": "csp_Mahua",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Kanju",
             "name": "Kanju(SP)",
             "type": 3,
             "api": "csp_Kanju",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_FourK",
             "name": "FourK(SP)",
             "type": 3,
             "api": "csp_FourK",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_YueTingBa",
             "name": "悦听吧(SP)",
             "type": 3,
             "api": "csp_YueTingBa",
-            "jar": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "马猴",
