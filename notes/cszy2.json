@@ -3631,11 +3631,27 @@
             "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
-            "key": "csp_Qingmai",
-            "name": "Qingmai(SP)",
+            "key": "csp_Qingmai2",
+            "name": "Qingmai2(SP)",
             "type": 3,
             "api": "csp_Qingmai",
             "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "博客",
+            "name": "博客(SP)",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": "https://qj3.ggtvb.cc|eecbio48dsq13kkk|122",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
+        },
+        {
+            "key": "火锅2",
+            "name": "火锅2(SP)",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": "https://ios.hgyx.vip|062dec75d039980e|Dart/3.5 (dart:io)",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
         },
         {
             "key": "csp_HC",
