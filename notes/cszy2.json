@@ -3638,6 +3638,14 @@
             "jar": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
+            "key": "博客",
+            "name": "博客(SP)",
+            "type": 3,
+            "api": "csp_AppQi",
+            "ext": "https://qj4.catbb.xyz|eecbio48dsq13kkk",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
+        },
+        {
             "key": "博客2",
             "name": "博客2(SP)",
             "type": 3,
