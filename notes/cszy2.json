@@ -3674,7 +3674,15 @@
             "name": "火锅3(SP)",
             "type": 3,
             "api": "csp_AppGet",
-            "ext": "https://ios.hgyx.vip|062dec75d039980e|119",
+            "ext": "https://ios.hgyx.vip|062dec75d039980e|V119",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
+        },
+        {
+            "key": "火锅4",
+            "name": "火锅4(SP)",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": "https://ios.hgyx.vip|062dec75d039980e|Dart/3.5 (dart:io)",
             "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
         },
         {
