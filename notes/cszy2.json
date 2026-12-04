@@ -3735,6 +3735,20 @@
             "jar": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83"
         },
         {
+            "key": "csp_DianYingXia",
+            "name": "电影虾(SP)",
+            "type": 3,
+            "api": "csp_DianYingXia",
+            "jar": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83"
+        },
+        {
+            "key": "csp_JuXiaFan",
+            "name": "聚下(SP)",
+            "type": 3,
+            "api": "csp_JuXiaFan",
+            "jar": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83"
+        },
+        {
             "key": "csp_Freeokk",
             "name": "Freeokk(SP)",
             "type": 3,
