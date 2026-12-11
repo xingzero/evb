@@ -3835,7 +3835,7 @@
             "name": "Dalv(SP)",
             "type": 3,
             "api": "csp_Dalv",
-            "jar": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968"
+            "jar": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83"
         },
         {
             "key": "csp_DianYingXia",
@@ -3877,6 +3877,14 @@
             "name": "GiriGiri(SP)",
             "type": 3,
             "api": "csp_GiriGiri",
+            "jar": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968"
+        },
+        {
+            "key": "csp_GiriGiri2",
+            "name": "GiriGiri2(SP)",
+            "type": 3,
+            "api": "csp_GiriGiri",
+            "ext": "https://ani.girigirilove.com",
             "jar": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968"
         },
         {
