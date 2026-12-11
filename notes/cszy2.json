@@ -3965,6 +3965,28 @@
             "jar": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968"
         },
         {
+            "key": "giri",
+            "name": "giri(xbpq)",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+                "分类": "TV番剧$2#国产动漫$22#剧场版$3#4K分区$20#欧美动漫$21",
+                "分类url": "https://ani.girigirilove.com/browse/{cateid}--------{catepg}---.html"
+            },
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/XBPQ240905.jar;md5;84a917ee083f9159823f80c51c81f71e"
+        },
+        {
+            "key":"打驴动漫",
+            "name":"打驴影视",
+            "type":3,
+            "api":"csp_XBPQ",
+            "ext":{
+                "分类":"全部$20#日番$21#国产$22#热门新番$23#动漫电影$24#欧美$25",
+                "分类url":"https://www.sbdl.cc/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html"
+            },
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/XBPQ240905.jar;md5;84a917ee083f9159823f80c51c81f71e"
+        },
+        {
             "key": "马猴",
             "name": "马猴(SP)",
             "type": 3,
